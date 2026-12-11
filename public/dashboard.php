@@ -15,3 +15,5 @@ if (!isset($_SESSION['user_id'])) {
   <p>Welcome, <?= htmlspecialchars($_SESSION['username']) ?>.</p>
   <p><a href="logout.php">Logout</a></p>
 </body></html>
+
+
